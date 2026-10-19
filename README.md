@@ -1,3 +1,4 @@
+> **This repository is archived and no longer maintained.** For a current alternative, see [Vision Agents](https://github.com/GetStream/Vision-Agents).
 
 # Real-time Video AI by Stream 🛥
 ![Real-time AI powered by Stream](./assets/cover.png)
